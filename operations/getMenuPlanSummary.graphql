@@ -22,10 +22,9 @@ query GetMenuPlanSummary($menuPlanId: ID!) {
         plateCost
         weeklyTargetBudget
         weekSummaries {
-          weekNumber
+          week
           totalCost
           totalHeadCount
-          plateCost
         }
       }
       location {

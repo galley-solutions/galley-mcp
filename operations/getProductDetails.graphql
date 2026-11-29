@@ -2,7 +2,7 @@
 # Query to get product and recipe information independently
 # Purpose: Product verification and standalone analysis
 
-query GetProductDetails($productIds: [String!]!, $locationId: String) {
+query GetProductDetails($productIds: [String!]!, $locationId: ID) {
   viewer {
     productConnection(
       filters: { ids: $productIds }
